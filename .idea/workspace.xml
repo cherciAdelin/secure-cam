@@ -5,10 +5,11 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="3455c1cd-ae33-40fe-962e-d85c9e75f6a5" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/main/resources/static/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/CHANGELOG.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docker-compose.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dockerfile" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/readme.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/securecam/StreamController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/securecam/StreamController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/securecam/CameraAndStreamTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/securecam/CameraAndStreamTest.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -27,23 +28,23 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.3588258635319854" />
-      <entry key="MS500" value="3.2343381579478545" />
-      <entry key="S2" value="7.58579632296908" />
-      <entry key="S5" value="10.284396456366885" />
-      <entry key="S10" value="11.526419893405821" />
-      <entry key="S30" value="12.48029659725825" />
-      <entry key="S60" value="12.736394447783413" />
-      <entry key="M2" value="12.867243845289511" />
-      <entry key="M5" value="12.946666789312916" />
-      <entry key="M10" value="12.97329477381604" />
-      <entry key="M15" value="12.982187921372542" />
-      <entry key="M30" value="12.991089660405702" />
-      <entry key="H1" value="12.995543754564538" />
-      <entry key="H2" value="12.997771608301631" />
-      <entry key="H4" value="12.998885736896774" />
-      <entry key="D1" value="12.999814280141203" />
-      <entry key="W1" value="12.99997346836282" />
+      <entry key="MS100" value="1.0000000009575174" />
+      <entry key="MS500" value="1.0251119076078086" />
+      <entry key="S2" value="2.1705014752979803" />
+      <entry key="S5" value="3.965648477477276" />
+      <entry key="S10" value="5.352013408692427" />
+      <entry key="S30" value="6.900508840285047" />
+      <entry key="S60" value="7.677079156292419" />
+      <entry key="M2" value="9.622446843496828" />
+      <entry key="M5" value="14.20815904297442" />
+      <entry key="M10" value="17.35297172199448" />
+      <entry key="M15" value="18.704815659175818" />
+      <entry key="M30" value="20.244955162540496" />
+      <entry key="H1" value="21.093810232543053" />
+      <entry key="H2" value="21.539499494009718" />
+      <entry key="H4" value="21.76786762273717" />
+      <entry key="D1" value="21.961047215490538" />
+      <entry key="W1" value="21.994428815022996" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -65,23 +66,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.0812979434081267" />
-      <entry key="MS500" value="3.0941015389063335" />
-      <entry key="S2" value="7.461172781564237" />
-      <entry key="S5" value="10.201424930824421" />
-      <entry key="S10" value="11.476278125769044" />
-      <entry key="S30" value="12.461238778953652" />
-      <entry key="S60" value="12.726542001168749" />
-      <entry key="M2" value="12.862234265257857" />
-      <entry key="M5" value="12.944642627158046" />
-      <entry key="M10" value="12.972279276994524" />
-      <entry key="M15" value="12.981510162396264" />
-      <entry key="M30" value="12.99075039985848" />
-      <entry key="H1" value="12.995374028930149" />
-      <entry key="H2" value="12.99768672163223" />
-      <entry key="H4" value="12.998843287597516" />
-      <entry key="D1" value="12.999807204429457" />
-      <entry key="W1" value="12.99997245752656" />
+      <entry key="MS100" value="0.8705505641591693" />
+      <entry key="MS500" value="0.9972637072370555" />
+      <entry key="S2" value="2.1577324714333157" />
+      <entry key="S5" value="3.956885297352319" />
+      <entry key="S10" value="5.3461717043161086" />
+      <entry key="S30" value="6.897993649396639" />
+      <entry key="S60" value="7.675454529441824" />
+      <entry key="M2" value="9.620736621402086" />
+      <entry key="M5" value="14.206542191216574" />
+      <entry key="M10" value="17.35183788983618" />
+      <entry key="M15" value="18.703966161373554" />
+      <entry key="M30" value="20.244477001847642" />
+      <entry key="H1" value="21.093556416827095" />
+      <entry key="H2" value="21.53936871575394" />
+      <entry key="H4" value="21.76780124177637" />
+      <entry key="D1" value="21.961036012141776" />
+      <entry key="W1" value="21.994427211091878" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -109,7 +110,7 @@
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "Spring Boot.MainApp.executor": "Run",
     "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "temp-links",
+    "git-widget-placeholder": "Docker-and-documentation",
     "ignore.virus.scanning.warn.message": "true",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "C:/Users/Ade/Documents/GitHub/secure-cam/src/main/resources",
